@@ -1,32 +1,63 @@
 @keyframes fadeOutIn {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0; }
+    0% {
+        opacity: 1;
+        animation-timing-function: ease-out;
+    }
+    50% {
+        opacity: 0;
+        animation-timing-function: ease-in;
+    }
+    100% {
+        opacity: 1;
+    }
 }
 
 @keyframes moveLeft {
-    0% { margin-left: 0; }
-    50% { margin-left: 5%; }
-    51% { margin-left: -5%; }
-    100% { margin-left: 0; }
+    0% {
+        margin-left: 0;
+        animation-timing-function: ease-out;
+    }
+    50% {
+        margin-left: 5%;
+        animation-timing-function: step-end;
+    }
+    51% {
+        margin-left: -5%;
+        animation-timing-function: ease-in;
+    }
+    100% {
+        margin-left: 0;
+    }
 }
 
 @keyframes moveRight {
-    0% { margin-right: 0; }
-    50% { margin-right: 5%; }
-    51% { margin-right: -5%; }
-    100% { margin-right: 0; }
+    0% {
+        margin-right: 0;
+        animation-timing-function: ease-out;
+    }
+    50% {
+        margin-right: 5%;
+        animation-timing-function: step-end;
+    }
+    51% {
+        margin-right: -5%;
+        animation-timing-function: ease-in;
+    }
+    100% {
+        margin-right: 0;
+    }
 }
 
 .fade-animation {
-    animation: fadeOutIn 2s ease-in-out;
+    animation: fadeOutIn 2s linear;
 }
 
 #player1.fade-animation {
-    animation: moveLeft 2s ease-in, fadeOutIn 2s ease-in-out;
+    animation: moveLeft 2s linear, fadeOutIn 2s linear;
 }
 
 #player2.fade-animation {
-    animation: moveRight 2s ease-in, fadeOutIn 2s ease-in-out;
+    animation: moveRight 2s linear, fadeOutIn 2s linear;
 }
 
 body, html {
